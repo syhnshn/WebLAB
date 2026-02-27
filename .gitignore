@@ -1,0 +1,18 @@
+# Node modules
+node_modules/
+
+# Mac / Windows temp files
+.DS_Store
+Thumbs.db
+
+# Build
+dist/
+dist-ssr/
+
+# Local env files
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/

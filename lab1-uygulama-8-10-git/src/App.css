@@ -1,0 +1,72 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 80vh;
+  gap: 1.5rem;
+}
+
+h1 {
+  font-size: 2.5rem;
+  color: #646cff;
+  margin-bottom: 0.25rem;
+}
+
+h2 {
+  font-size: 1.8rem;
+  color: #535bf2;
+  margin-bottom: 1rem;
+}
+
+h3 {
+  font-size: 1.4rem;
+  color: #646cff;
+  margin-bottom: 0.8rem;
+}
+
+.info-card,
+.hobi-card {
+  background: #1a1a2e;
+  border: 1px solid #646cff;
+  border-radius: 12px;
+  padding: 2rem 3rem;
+  text-align: left;
+  box-shadow: 0 4px 20px rgba(100, 108, 255, 0.15);
+  width: 100%;
+  max-width: 450px;
+}
+
+.info-card p {
+  font-size: 1.1rem;
+  margin: 0.6rem 0;
+  color: #e0e0e0;
+}
+
+.info-card strong {
+  color: #646cff;
+}
+
+.hobi-card ul {
+  list-style: none;
+  padding: 0;
+}
+
+.hobi-card li {
+  font-size: 1.05rem;
+  padding: 0.4rem 0;
+  color: #e0e0e0;
+  border-bottom: 1px solid rgba(100, 108, 255, 0.1);
+}
+
+.hobi-card li:last-child {
+  border-bottom: none;
+}

@@ -1,0 +1,46 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 80vh;
+}
+
+h1 {
+  font-size: 2.5rem;
+  color: #646cff;
+  margin-bottom: 0.5rem;
+}
+
+h2 {
+  font-size: 1.8rem;
+  color: #535bf2;
+  margin-bottom: 2rem;
+}
+
+.info-card {
+  background: #1a1a2e;
+  border: 1px solid #646cff;
+  border-radius: 12px;
+  padding: 2rem 3rem;
+  text-align: left;
+  box-shadow: 0 4px 20px rgba(100, 108, 255, 0.15);
+}
+
+.info-card p {
+  font-size: 1.1rem;
+  margin: 0.6rem 0;
+  color: #e0e0e0;
+}
+
+.info-card strong {
+  color: #646cff;
+}
